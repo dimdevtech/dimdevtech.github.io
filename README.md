@@ -1,6 +1,6 @@
 # Portofolio Dimas Satrio Nurindho
 
-Portofolio web Dimas Satrio Nurindho — Teknisi Elektronik & IT Support dari Mayong, Jepara.
+Portofolio web Dimas Satrio Nurindho - Teknisi Elektronik & IT Support, terbuka untuk peluang kerja.
 
 Gaya PCB silkscreen: papan hijau solder-mask, trace tembaga, chip komponen, dan animasi sinyal. Satu file `index.html` mandiri, tanpa build step.
 
